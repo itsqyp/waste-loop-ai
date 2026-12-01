@@ -71,4 +71,6 @@ export interface WasteListingCardProps {
 export interface ListingDetailsModalProps {
   listing: MarketplaceListing | null;
   onClose: () => void;
+  onMakeOffer: (listing: MarketplaceListing) => void;
+  onPurchase: (listing: MarketplaceListing) => void;
 }
