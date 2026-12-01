@@ -34,6 +34,8 @@ function LoginForm() {
 
     if (accountType === "factory") {
       navigate("/seller");
+    } else if (accountType === "recycler") {
+      navigate("/buyer");
     }
   };
   return (
