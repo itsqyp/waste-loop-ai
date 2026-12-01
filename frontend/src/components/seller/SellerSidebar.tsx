@@ -1,18 +1,66 @@
+export type SellerSection =
+  | "dashboard"
+  | "listings"
+  | "add-waste"
+  | "offers"
+  | "earnings"
+  | "transactions";
+
 interface SellerSidebarProps {
   isOpen: boolean;
   onClose: () => void;
+  activeSection: SellerSection;
+  onNavigate: (section: SellerSection) => void;
 }
 
-const navigationItems = [
-  { label: "Dashboard", icon: "ri-dashboard-line" },
-  { label: "My Listings", icon: "ri-box-3-line" },
-  { label: "Add Waste", icon: "ri-add-circle-line" },
-  { label: "Offers", icon: "ri-hand-coin-line" },
-  { label: "Earnings", icon: "ri-wallet-3-line" },
-  { label: "Transactions", icon: "ri-exchange-line" },
+const navigationItems: {
+  label: string;
+  icon: string;
+  section: SellerSection;
+}[] = [
+  {
+    label: "Dashboard",
+    icon: "ri-dashboard-line",
+    section: "dashboard",
+  },
+  {
+    label: "My Listings",
+    icon: "ri-box-3-line",
+    section: "listings",
+  },
+  {
+    label: "Add Waste",
+    icon: "ri-add-circle-line",
+    section: "add-waste",
+  },
+  {
+    label: "Offers",
+    icon: "ri-hand-coin-line",
+    section: "offers",
+  },
+  {
+    label: "Earnings",
+    icon: "ri-wallet-3-line",
+    section: "earnings",
+  },
+  {
+    label: "Transactions",
+    icon: "ri-exchange-line",
+    section: "transactions",
+  },
 ];
 
-function SellerSidebar({ isOpen, onClose }: SellerSidebarProps) {
+function SellerSidebar({
+  isOpen,
+  onClose,
+  activeSection,
+  onNavigate,
+}: SellerSidebarProps) {
+  const handleNavigation = (section: SellerSection) => {
+    onNavigate(section);
+    onClose();
+  };
+
   return (
     <>
       {/* Backdrop */}
@@ -68,20 +116,25 @@ function SellerSidebar({ isOpen, onClose }: SellerSidebarProps) {
           </p>
 
           <div className="space-y-2">
-            {navigationItems.map((item, index) => (
-              <button
-                key={item.label}
-                onClick={onClose}
-                className={`flex w-full items-center gap-4 px-4 py-3 text-left text-sm transition-colors ${
-                  index === 0
-                    ? "bg-dusty-olive text-white"
-                    : "text-porcelain/70 hover:bg-white/10 hover:text-white"
-                }`}
-              >
-                <i className={`${item.icon} text-xl`} />
-                {item.label}
-              </button>
-            ))}
+            {navigationItems.map((item) => {
+              const isActive = activeSection === item.section;
+
+              return (
+                <button
+                  key={item.section}
+                  onClick={() => handleNavigation(item.section)}
+                  aria-current={isActive ? "page" : undefined}
+                  className={`flex w-full items-center gap-4 px-4 py-3 text-left text-sm transition-colors ${
+                    isActive
+                      ? "bg-dusty-olive text-white"
+                      : "text-porcelain/70 hover:bg-white/10 hover:text-white"
+                  }`}
+                >
+                  <i className={`${item.icon} text-xl`} />
+                  {item.label}
+                </button>
+              );
+            })}
           </div>
         </nav>
 
