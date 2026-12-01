@@ -1,0 +1,248 @@
+{
+  "transportPartner": {
+    "id": "TP-001",
+    "name": "GreenMove Logistics",
+    "contactPerson": "Rahim Ahmed",
+    "initials": "GA",
+    "location": "Gazipur, Bangladesh",
+    "phone": "+880 1712-345678",
+    "email": "greenmove@example.com"
+  },
+  "statistics": [
+    {
+      "id": "new",
+      "title": "New Requests",
+      "value": 8,
+      "description": "Awaiting vehicle assignment",
+      "icon": "ri-inbox-archive-line",
+      "trend": "+3 this week"
+    },
+    {
+      "id": "active",
+      "title": "Active Shipments",
+      "value": 12,
+      "description": "Currently on the road",
+      "icon": "ri-truck-line",
+      "trend": "4 arriving today"
+    },
+    {
+      "id": "completed",
+      "title": "Completed Deliveries",
+      "value": 86,
+      "description": "Successfully delivered",
+      "icon": "ri-checkbox-circle-line",
+      "trend": "+12 this month"
+    },
+    {
+      "id": "vehicles",
+      "title": "Available Vehicles",
+      "value": 5,
+      "description": "Ready for assignment",
+      "icon": "ri-car-line",
+      "trend": "Out of 9 vehicles"
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "VEH-001",
+      "vehicleName": "Ashok Leyland Dost",
+      "vehicleType": "Mini Truck",
+      "registrationNumber": "DHA-METRO-11-4521",
+      "capacityKg": 1500,
+      "status": "Available",
+      "driver": "Karim Uddin",
+      "driverPhone": "+880 1711-111111"
+    },
+    {
+      "id": "VEH-002",
+      "vehicleName": "Tata 407",
+      "vehicleType": "Medium Truck",
+      "registrationNumber": "DHA-METRO-15-2389",
+      "capacityKg": 3500,
+      "status": "On Delivery",
+      "driver": "Jamal Hossain",
+      "driverPhone": "+880 1722-222222"
+    },
+    {
+      "id": "VEH-003",
+      "vehicleName": "Isuzu NKR",
+      "vehicleType": "Medium Truck",
+      "registrationNumber": "GAZIPUR-TA-9081",
+      "capacityKg": 5000,
+      "status": "Available",
+      "driver": "Sabbir Ahmed",
+      "driverPhone": "+880 1733-333333"
+    },
+    {
+      "id": "VEH-004",
+      "vehicleName": "Hino Ranger",
+      "vehicleType": "Heavy Truck",
+      "registrationNumber": "DHA-METRO-16-7812",
+      "capacityKg": 10000,
+      "status": "Maintenance",
+      "driver": "Not Assigned",
+      "driverPhone": ""
+    }
+  ],
+  "newShipments": [
+    {
+      "id": "SHP-2026-041",
+      "orderId": "ORD-2026-108",
+      "batchId": "BATCH-PET-024",
+      "material": "Recycled PET Flakes",
+      "category": "Plastic",
+      "quantityKg": 1200,
+      "pickupLocation": "Gazipur Industrial Area",
+      "pickupContact": "GreenCycle Traders",
+      "deliveryLocation": "Narayanganj, Bangladesh",
+      "buyer": "EcoFiber Industries",
+      "requiredDeliveryDate": "2026-12-04",
+      "priority": "High",
+      "status": "Awaiting Assignment"
+    },
+    {
+      "id": "SHP-2026-042",
+      "orderId": "ORD-2026-109",
+      "batchId": "BATCH-PAP-018",
+      "material": "Sorted OCC Paper",
+      "category": "Paper",
+      "quantityKg": 2800,
+      "pickupLocation": "Tongi, Gazipur",
+      "pickupContact": "PaperLoop Traders",
+      "deliveryLocation": "Savar, Dhaka",
+      "buyer": "Bengal Paper Mills",
+      "requiredDeliveryDate": "2026-12-05",
+      "priority": "Normal",
+      "status": "Awaiting Assignment"
+    },
+    {
+      "id": "SHP-2026-043",
+      "orderId": "ORD-2026-110",
+      "batchId": "BATCH-MET-031",
+      "material": "Aluminium Scrap",
+      "category": "Metal",
+      "quantityKg": 900,
+      "pickupLocation": "Uttara, Dhaka",
+      "pickupContact": "MetalWorks Traders",
+      "deliveryLocation": "Ashulia, Dhaka",
+      "buyer": "United Metal Recyclers",
+      "requiredDeliveryDate": "2026-12-03",
+      "priority": "High",
+      "status": "Awaiting Assignment"
+    }
+  ],
+  "shipments": [
+    {
+      "id": "SHP-2026-036",
+      "orderId": "ORD-2026-101",
+      "batchId": "BATCH-PET-021",
+      "material": "Recycled PET Flakes",
+      "quantityKg": 2400,
+      "pickupLocation": "Gazipur, Bangladesh",
+      "deliveryLocation": "Chattogram, Bangladesh",
+      "buyer": "Delta Polymer Industries",
+      "vehicleId": "VEH-002",
+      "driver": "Jamal Hossain",
+      "pickupDate": "2026-11-30",
+      "pickupSlot": "09:00 AM - 11:00 AM",
+      "estimatedDelivery": "2026-12-02",
+      "status": "In Transit",
+      "pickupSequence": 1
+    },
+    {
+      "id": "SHP-2026-037",
+      "orderId": "ORD-2026-102",
+      "batchId": "BATCH-PAP-016",
+      "material": "Recycled Cardboard",
+      "quantityKg": 1800,
+      "pickupLocation": "Tongi, Gazipur",
+      "deliveryLocation": "Savar, Dhaka",
+      "buyer": "Bengal Packaging Ltd",
+      "vehicleId": "VEH-001",
+      "driver": "Karim Uddin",
+      "pickupDate": "2026-12-01",
+      "pickupSlot": "10:00 AM - 12:00 PM",
+      "estimatedDelivery": "2026-12-01",
+      "status": "Picked Up",
+      "pickupSequence": 2
+    },
+    {
+      "id": "SHP-2026-038",
+      "orderId": "ORD-2026-103",
+      "batchId": "BATCH-MET-027",
+      "material": "Sorted Aluminium",
+      "quantityKg": 750,
+      "pickupLocation": "Dhaka, Bangladesh",
+      "deliveryLocation": "Narayanganj, Bangladesh",
+      "buyer": "Metro Metal Works",
+      "vehicleId": "VEH-003",
+      "driver": "Sabbir Ahmed",
+      "pickupDate": "2026-12-01",
+      "pickupSlot": "02:00 PM - 04:00 PM",
+      "estimatedDelivery": "2026-12-01",
+      "status": "Delivered",
+      "pickupSequence": 1
+    }
+  ],
+  "pickupSchedule": [
+    {
+      "id": "PK-001",
+      "shipmentId": "SHP-2026-037",
+      "batchId": "BATCH-PAP-016",
+      "pickupDate": "2026-12-01",
+      "pickupSlot": "10:00 AM - 12:00 PM",
+      "pickupLocation": "Tongi, Gazipur",
+      "vehicleId": "VEH-001",
+      "sequence": 2,
+      "status": "Completed"
+    },
+    {
+      "id": "PK-002",
+      "shipmentId": "SHP-2026-041",
+      "batchId": "BATCH-PET-024",
+      "pickupDate": "2026-12-02",
+      "pickupSlot": "09:00 AM - 11:00 AM",
+      "pickupLocation": "Gazipur Industrial Area",
+      "vehicleId": null,
+      "sequence": 1,
+      "status": "Unassigned"
+    },
+    {
+      "id": "PK-003",
+      "shipmentId": "SHP-2026-042",
+      "batchId": "BATCH-PAP-018",
+      "pickupDate": "2026-12-02",
+      "pickupSlot": "01:00 PM - 03:00 PM",
+      "pickupLocation": "Tongi, Gazipur",
+      "vehicleId": null,
+      "sequence": 2,
+      "status": "Unassigned"
+    }
+  ],
+  "recentActivity": [
+    {
+      "id": "ACT-001",
+      "title": "Shipment delivered",
+      "description": "SHP-2026-038 delivered to Metro Metal Works",
+      "date": "2026-12-01",
+      "time": "11:45 AM",
+      "icon": "ri-checkbox-circle-line"
+    },
+    {
+      "id": "ACT-002",
+      "title": "Pickup completed",
+      "description": "BATCH-PAP-016 collected from Tongi",
+      "date": "2026-12-01",
+      "time": "10:30 AM",
+      "icon": "ri-truck-line"
+    },
+    {
+      "id": "ACT-003",
+      "title": "New shipment request",
+      "description": "SHP-2026-041 requires vehicle assignment",
+      "date": "2026-12-01",
+      "time": "09:15 AM",
+      "icon": "ri-inbox-archive-line"
+    }
+  ]
+}
