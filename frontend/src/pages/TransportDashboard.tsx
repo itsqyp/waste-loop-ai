@@ -8,7 +8,7 @@ import TransportSidebar, {
 
 import TransportHeader from "../components/transport/TransportHeader";
 import TransportOverview from "../components/transport/TransportOverview";
-
+import NewShipments from "../components/transport/shipments/NewShipments";
 const sectionTitles: Record<TransportSection, string> = {
   dashboard: "Dashboard",
   "new-shipments": "New Shipments",
@@ -30,6 +30,9 @@ function TransportDashboard() {
   const renderSection = () => {
     if (activeSection === "dashboard") {
       return <TransportOverview />;
+    }
+    if (activeSection === "new-shipments") {
+      return <NewShipments />;
     }
 
     const descriptions: Record<
