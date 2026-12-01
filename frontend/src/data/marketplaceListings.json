@@ -1,0 +1,201 @@
+{
+  "categories": [
+    "Cotton",
+    "Polyester",
+    "Denim",
+    "Viscose",
+    "Blended Fabric",
+    "Nylon",
+    "Wool",
+    "Other"
+  ],
+  "qualityGrades": ["Premium", "Standard", "Industrial"],
+  "locations": [
+    "Dhaka",
+    "Gazipur",
+    "Narayanganj",
+    "Chattogram",
+    "Savar",
+    "Cumilla"
+  ],
+  "listings": [
+    {
+      "id": "WL-2001",
+      "name": "Recycled Cotton Fiber",
+      "category": "Cotton",
+      "image": "/images/marketplace/cotton-fiber.jpg",
+      "description": "Cleaned and processed cotton fiber recovered from textile cutting waste.",
+      "composition": [
+        {
+          "fiber": "Cotton",
+          "percentage": 98
+        },
+        {
+          "fiber": "Other",
+          "percentage": 2
+        }
+      ],
+      "availableQuantityKg": 1200,
+      "minimumOrderKg": 100,
+      "pricePerKg": 85,
+      "quality": "Premium",
+      "processingMethod": "Mechanical Fiber Recovery",
+      "color": "Natural White",
+      "location": "Gazipur",
+      "trader": {
+        "name": "GreenLoop Traders",
+        "rating": 4.8
+      },
+      "publishedDate": "2026-11-28",
+      "status": "Available",
+      "featured": true
+    },
+    {
+      "id": "WL-2002",
+      "name": "Polyester Fabric Waste",
+      "category": "Polyester",
+      "image": "/images/marketplace/polyester-waste.jpg",
+      "description": "Sorted polyester fabric scraps suitable for industrial recycling.",
+      "composition": [
+        {
+          "fiber": "Polyester",
+          "percentage": 100
+        }
+      ],
+      "availableQuantityKg": 850,
+      "minimumOrderKg": 150,
+      "pricePerKg": 65,
+      "quality": "Standard",
+      "processingMethod": "Sorting and Shredding",
+      "color": "Mixed",
+      "location": "Narayanganj",
+      "trader": {
+        "name": "EcoWaste Solutions",
+        "rating": 4.6
+      },
+      "publishedDate": "2026-11-27",
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "id": "WL-2003",
+      "name": "Denim Cutting Waste",
+      "category": "Denim",
+      "image": "/images/marketplace/denim-waste.jpg",
+      "description": "Sorted denim cutting waste suitable for recycled yarn production.",
+      "composition": [
+        {
+          "fiber": "Cotton",
+          "percentage": 85
+        },
+        {
+          "fiber": "Polyester",
+          "percentage": 13
+        },
+        {
+          "fiber": "Elastane",
+          "percentage": 2
+        }
+      ],
+      "availableQuantityKg": 600,
+      "minimumOrderKg": 100,
+      "pricePerKg": 95,
+      "quality": "Premium",
+      "processingMethod": "Manual Sorting and Baling",
+      "color": "Blue",
+      "location": "Dhaka",
+      "trader": {
+        "name": "Circular Materials BD",
+        "rating": 4.9
+      },
+      "publishedDate": "2026-11-26",
+      "status": "Available",
+      "featured": true
+    },
+    {
+      "id": "WL-2004",
+      "name": "Viscose Fabric Scraps",
+      "category": "Viscose",
+      "image": "/images/marketplace/viscose-scraps.jpg",
+      "description": "Processed viscose fabric scraps collected from garment manufacturing.",
+      "composition": [
+        {
+          "fiber": "Viscose",
+          "percentage": 100
+        }
+      ],
+      "availableQuantityKg": 450,
+      "minimumOrderKg": 50,
+      "pricePerKg": 72,
+      "quality": "Standard",
+      "processingMethod": "Sorting and Baling",
+      "color": "Mixed",
+      "location": "Savar",
+      "trader": {
+        "name": "TextileCycle BD",
+        "rating": 4.5
+      },
+      "publishedDate": "2026-11-25",
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "id": "WL-2005",
+      "name": "Blended Fabric Waste",
+      "category": "Blended Fabric",
+      "image": "/images/marketplace/blended-fabric.jpg",
+      "description": "Mixed cotton-polyester fabric waste prepared for industrial reuse.",
+      "composition": [
+        {
+          "fiber": "Cotton",
+          "percentage": 60
+        },
+        {
+          "fiber": "Polyester",
+          "percentage": 40
+        }
+      ],
+      "availableQuantityKg": 1800,
+      "minimumOrderKg": 200,
+      "pricePerKg": 55,
+      "quality": "Industrial",
+      "processingMethod": "Shredding and Compression",
+      "color": "Mixed",
+      "location": "Chattogram",
+      "trader": {
+        "name": "ReSource Traders",
+        "rating": 4.4
+      },
+      "publishedDate": "2026-11-24",
+      "status": "Available",
+      "featured": false
+    },
+    {
+      "id": "WL-2006",
+      "name": "Nylon Fabric Waste",
+      "category": "Nylon",
+      "image": "/images/marketplace/nylon-waste.jpg",
+      "description": "Sorted nylon scraps for industrial material recovery.",
+      "composition": [
+        {
+          "fiber": "Nylon",
+          "percentage": 100
+        }
+      ],
+      "availableQuantityKg": 320,
+      "minimumOrderKg": 50,
+      "pricePerKg": 110,
+      "quality": "Premium",
+      "processingMethod": "Sorting and Cleaning",
+      "color": "Black",
+      "location": "Gazipur",
+      "trader": {
+        "name": "GreenLoop Traders",
+        "rating": 4.7
+      },
+      "publishedDate": "2026-11-22",
+      "status": "Available",
+      "featured": false
+    }
+  ]
+}
