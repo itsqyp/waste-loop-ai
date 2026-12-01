@@ -1,12 +1,23 @@
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+
+import LoginPage from "./pages/LoginPage";
+import SellerDashboard from "./pages/SellerDashboard";
+
 function App() {
   return (
-    <div className="min-h-screen bg-porcelain text-jet-black">
-      <h1 className="font-sans text-4xl">Welcome to WasteLoopAI</h1>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/login" element={<LoginPage />} />
 
-      <button className="rounded-xl bg-dusty-olive px-6 py-3 text-white">
-        Get Started
-      </button>
-    </div>
+        <Route path="/seller" element={<SellerDashboard />} />
+
+        {/* Default route */}
+        <Route path="/" element={<Navigate to="/login" replace />} />
+
+        {/* Unknown routes */}
+        <Route path="*" element={<Navigate to="/login" replace />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
 
