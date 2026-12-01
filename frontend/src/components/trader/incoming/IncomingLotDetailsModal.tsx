@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import type { IncomingLot } from "./incomingLotTypes";
 
 interface IncomingLotDetailsModalProps {
-  lot: IncomingLot | null;
+  lot: IncomingLot;
   onClose: () => void;
   onRecordMeasurement: (lotId: string, weight: number) => void;
   onVerifyWeight: (lotId: string, weight: number) => void;
@@ -14,35 +14,32 @@ function IncomingLotDetailsModal({
   onRecordMeasurement,
   onVerifyWeight,
 }: IncomingLotDetailsModalProps) {
-  const [measuredWeight, setMeasuredWeight] = useState("");
-  const [verifiedWeight, setVerifiedWeight] = useState("");
+  const [measuredWeight, setMeasuredWeight] = useState(
+    lot.traderMeasuredWeightKg?.toString() ?? "",
+  );
+
+  const [verifiedWeight, setVerifiedWeight] = useState(
+    lot.verifiedWeightKg?.toString() ?? "",
+  );
+
   const [error, setError] = useState("");
 
+  // Escape key and body scroll management
   useEffect(() => {
-    if (lot) {
-      setMeasuredWeight(lot.traderMeasuredWeightKg?.toString() ?? "");
-      setVerifiedWeight(lot.verifiedWeightKg?.toString() ?? "");
-      setError("");
-    }
-  }, [lot]);
-
-  useEffect(() => {
-    if (!lot) return;
-
     const handleEscape = (event: KeyboardEvent) => {
       if (event.key === "Escape") onClose();
     };
+
+    const previousOverflow = document.body.style.overflow;
 
     document.addEventListener("keydown", handleEscape);
     document.body.style.overflow = "hidden";
 
     return () => {
       document.removeEventListener("keydown", handleEscape);
-      document.body.style.overflow = "";
+      document.body.style.overflow = previousOverflow;
     };
-  }, [lot, onClose]);
-
-  if (!lot) return null;
+  }, [onClose]);
 
   const parsedMeasuredWeight = Number(measuredWeight);
   const parsedVerifiedWeight = Number(verifiedWeight);
@@ -58,7 +55,9 @@ function IncomingLotDetailsModal({
     parsedVerifiedWeight > 0;
 
   const canRecordMeasurement =
-    hasMeasuredWeight && parsedMeasuredWeight !== lot.traderMeasuredWeightKg;
+    hasMeasuredWeight &&
+    parsedMeasuredWeight !== lot.traderMeasuredWeightKg &&
+    lot.verifiedWeightKg === null;
 
   const canVerify =
     hasMeasuredWeight &&
@@ -117,9 +116,11 @@ function IncomingLotDetailsModal({
             <p className="text-xs font-semibold text-dusty-olive">
               Incoming Lot · {lot.id}
             </p>
+
             <h2 className="mt-2 text-xl font-bold text-jet-black">
               {lot.material}
             </h2>
+
             <p className="mt-1 text-sm text-jet-black/50">
               Submitted by {lot.seller}
             </p>
@@ -173,6 +174,7 @@ function IncomingLotDetailsModal({
               <h3 className="text-base font-bold text-jet-black">
                 Weight Verification
               </h3>
+
               <p className="mt-1 text-xs leading-5 text-jet-black/50">
                 Record the scale measurement first, then confirm the accepted
                 weight after inspection.
@@ -198,7 +200,7 @@ function IncomingLotDetailsModal({
                 </div>
               </div>
 
-              {/* Measured Weight */}
+              {/* Trader Measured Weight */}
               <div className="rounded-xl border border-jet-black/10 p-4">
                 <label
                   htmlFor="measuredWeight"
@@ -219,12 +221,13 @@ function IncomingLotDetailsModal({
                       min="0.01"
                       step="0.01"
                       value={measuredWeight}
+                      disabled={lot.verifiedWeightKg !== null}
                       onChange={(event) => {
                         setMeasuredWeight(event.target.value);
                         setError("");
                       }}
                       placeholder="Enter measured weight"
-                      className="w-full rounded-xl border border-jet-black/15 bg-white px-4 py-3 pr-12 text-sm outline-none transition focus:border-dusty-olive focus:ring-2 focus:ring-dusty-olive/10"
+                      className="w-full rounded-xl border border-jet-black/15 bg-white px-4 py-3 pr-12 text-sm outline-none transition focus:border-dusty-olive focus:ring-2 focus:ring-dusty-olive/10 disabled:bg-porcelain disabled:text-jet-black/50"
                     />
 
                     <span className="absolute right-4 top-1/2 -translate-y-1/2 text-xs text-jet-black/40">
@@ -276,8 +279,8 @@ function IncomingLotDetailsModal({
                         setVerifiedWeight(event.target.value);
                         setError("");
                       }}
-                      placeholder="Enter verified weight"
                       disabled={lot.verifiedWeightKg !== null}
+                      placeholder="Enter verified weight"
                       className="w-full rounded-xl border border-jet-black/15 bg-white px-4 py-3 pr-12 text-sm outline-none transition focus:border-dusty-olive focus:ring-2 focus:ring-dusty-olive/10 disabled:bg-porcelain disabled:text-jet-black/50"
                     />
 
