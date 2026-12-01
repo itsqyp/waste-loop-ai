@@ -1,0 +1,174 @@
+{
+  "trader": {
+    "name": "GreenLoop Traders",
+    "contact": "Operations Manager",
+    "initials": "GT",
+    "location": "Gazipur, Bangladesh"
+  },
+  "statistics": [
+    {
+      "id": 1,
+      "title": "Incoming Lots",
+      "value": "18",
+      "description": "Lots received from sellers",
+      "icon": "ri-inbox-archive-line"
+    },
+    {
+      "id": 2,
+      "title": "Available Inventory",
+      "value": "4,850 kg",
+      "description": "Waste currently in stock",
+      "icon": "ri-stack-line"
+    },
+    {
+      "id": 3,
+      "title": "Processed Lots",
+      "value": "32",
+      "description": "Lots sorted and consolidated",
+      "icon": "ri-recycle-line"
+    },
+    {
+      "id": 4,
+      "title": "Pending Shipments",
+      "value": "07",
+      "description": "Orders awaiting dispatch",
+      "icon": "ri-truck-line"
+    }
+  ],
+  "incomingLots": [
+    {
+      "id": "IN-3001",
+      "seller": "Dhaka Textile Factory",
+      "material": "Cotton Fabric Waste",
+      "category": "Cotton",
+      "quantityKg": 180,
+      "receivedDate": "2026-12-01",
+      "quality": "Standard",
+      "status": "Received"
+    },
+    {
+      "id": "IN-3002",
+      "seller": "Modern Knitwear Ltd.",
+      "material": "Polyester Cutting Waste",
+      "category": "Polyester",
+      "quantityKg": 250,
+      "receivedDate": "2026-11-30",
+      "quality": "Premium",
+      "status": "Pending Verification"
+    },
+    {
+      "id": "IN-3003",
+      "seller": "Blue Denim Industries",
+      "material": "Denim Scraps",
+      "category": "Denim",
+      "quantityKg": 120,
+      "receivedDate": "2026-11-29",
+      "quality": "Standard",
+      "status": "Received"
+    },
+    {
+      "id": "IN-3004",
+      "seller": "Eastern Garments",
+      "material": "Mixed Fabric Waste",
+      "category": "Blended Fabric",
+      "quantityKg": 320,
+      "receivedDate": "2026-11-28",
+      "quality": "Industrial",
+      "status": "Processing"
+    }
+  ],
+  "processingBatches": [
+    {
+      "id": "BT-4001",
+      "name": "Cotton Fiber Batch A",
+      "category": "Cotton",
+      "sourceLots": 4,
+      "inputWeightKg": 820,
+      "outputWeightKg": 790,
+      "quality": "Premium",
+      "status": "Completed",
+      "createdDate": "2026-11-28"
+    },
+    {
+      "id": "BT-4002",
+      "name": "Polyester Batch B",
+      "category": "Polyester",
+      "sourceLots": 3,
+      "inputWeightKg": 650,
+      "outputWeightKg": 620,
+      "quality": "Standard",
+      "status": "Processing",
+      "createdDate": "2026-11-30"
+    },
+    {
+      "id": "BT-4003",
+      "name": "Denim Batch C",
+      "category": "Denim",
+      "sourceLots": 5,
+      "inputWeightKg": 1100,
+      "outputWeightKg": 1050,
+      "quality": "Premium",
+      "status": "Ready for Verification",
+      "createdDate": "2026-12-01"
+    }
+  ],
+  "shipments": [
+    {
+      "id": "SH-5001",
+      "buyer": "EcoFiber Recycling",
+      "material": "Recycled Cotton Fiber",
+      "quantityKg": 500,
+      "destination": "Dhaka",
+      "shipmentDate": "2026-11-29",
+      "status": "Dispatched"
+    },
+    {
+      "id": "SH-5002",
+      "buyer": "Circular Materials BD",
+      "material": "Denim Cutting Waste",
+      "quantityKg": 300,
+      "destination": "Narayanganj",
+      "shipmentDate": "2026-12-01",
+      "status": "Ready for Dispatch"
+    },
+    {
+      "id": "SH-5003",
+      "buyer": "EcoFiber Recycling",
+      "material": "Polyester Fabric Waste",
+      "quantityKg": 400,
+      "destination": "Dhaka",
+      "shipmentDate": "2026-12-02",
+      "status": "Pending"
+    }
+  ],
+  "recentActivity": [
+    {
+      "id": "ACT-01",
+      "title": "New incoming lot received",
+      "description": "180 kg Cotton Fabric Waste from Dhaka Textile Factory",
+      "date": "2026-12-01",
+      "type": "incoming"
+    },
+    {
+      "id": "ACT-02",
+      "title": "Batch ready for verification",
+      "description": "Denim Batch C — 1,050 kg processed output",
+      "date": "2026-12-01",
+      "type": "processing"
+    },
+    {
+      "id": "ACT-03",
+      "title": "Shipment prepared",
+      "description": "300 kg Denim Cutting Waste for Circular Materials BD",
+      "date": "2026-12-01",
+      "type": "shipment"
+    },
+    {
+      "id": "ACT-04",
+      "title": "New seller lot received",
+      "description": "250 kg Polyester Cutting Waste from Modern Knitwear Ltd.",
+      "date": "2026-11-30",
+      "type": "incoming"
+    }
+  ]
+}
