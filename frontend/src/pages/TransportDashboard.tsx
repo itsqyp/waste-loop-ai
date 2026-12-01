@@ -7,6 +7,7 @@ import TransportSidebar, {
 } from "../components/transport/TransportSidebar";
 
 import TransportHeader from "../components/transport/TransportHeader";
+import TransportOverview from "../components/transport/TransportOverview";
 
 const sectionTitles: Record<TransportSection, string> = {
   dashboard: "Dashboard",
@@ -28,26 +29,7 @@ function TransportDashboard() {
 
   const renderSection = () => {
     if (activeSection === "dashboard") {
-      return (
-        <div className="rounded-2xl border border-jet-black/10 bg-white p-8 shadow-sm">
-          <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-dusty-olive/10 text-dusty-olive">
-            <i className="ri-dashboard-line text-2xl" />
-          </div>
-
-          <h2 className="mt-5 text-xl font-bold text-jet-black">
-            Welcome to your Transport Dashboard
-          </h2>
-
-          <p className="mt-2 max-w-xl text-sm leading-6 text-jet-black/55">
-            Manage incoming shipment requests, assign vehicles, organize pickup
-            schedules, and track deliveries from trader warehouses to buyers.
-          </p>
-
-          <p className="mt-5 text-xs text-jet-black/40">
-            Your dashboard overview will be built next.
-          </p>
-        </div>
-      );
+      return <TransportOverview />;
     }
 
     const descriptions: Record<
