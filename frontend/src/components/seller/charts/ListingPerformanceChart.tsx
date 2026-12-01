@@ -1,13 +1,14 @@
 import { Bar } from "react-chartjs-2";
 import type { ChartData, ChartOptions } from "chart.js";
+import analyticsData from "../../../data/sellerAnalytics.json";
 import "./chartConfig";
 
 const listingPerformanceData: ChartData<"bar"> = {
-  labels: ["Active", "Pending", "Sold", "Under Review"],
+  labels: analyticsData.listingPerformance.map((item) => item.status),
   datasets: [
     {
       label: "Number of Listings",
-      data: [12, 3, 8, 2],
+      data: analyticsData.listingPerformance.map((item) => item.count),
       backgroundColor: ["#688b58", "#b5c6a6", "#162521", "#d5dfcc"],
       borderRadius: 0,
       barThickness: 38,

@@ -1,13 +1,14 @@
 import { Line } from "react-chartjs-2";
 import type { ChartData, ChartOptions } from "chart.js";
+import analyticsData from "../../../data/sellerAnalytics.json";
 import "./chartConfig";
 
 const earningsData: ChartData<"line"> = {
-  labels: ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
+  labels: analyticsData.monthlyEarnings.map((item) => item.month),
   datasets: [
     {
       label: "Earnings",
-      data: [18000, 25000, 22000, 38000, 45000, 85000],
+      data: analyticsData.monthlyEarnings.map((item) => item.amount),
       borderColor: "#688b58",
       backgroundColor: "rgba(104, 139, 88, 0.12)",
       fill: true,

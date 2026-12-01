@@ -1,0 +1,23 @@
+{
+  "monthlyEarnings": [
+    { "month": "Jan", "amount": 18000 },
+    { "month": "Feb", "amount": 25000 },
+    { "month": "Mar", "amount": 22000 },
+    { "month": "Apr", "amount": 38000 },
+    { "month": "May", "amount": 45000 },
+    { "month": "Jun", "amount": 85000 }
+  ],
+  "wasteDistribution": [
+    { "category": "Cotton", "quantityKg": 900 },
+    { "category": "Polyester", "quantityKg": 700 },
+    { "category": "Blended", "quantityKg": 400 },
+    { "category": "Denim", "quantityKg": 300 },
+    { "category": "Other", "quantityKg": 150 }
+  ],
+  "listingPerformance": [
+    { "status": "Active", "count": 12 },
+    { "status": "Pending", "count": 3 },
+    { "status": "Sold", "count": 8 },
+    { "status": "Under Review", "count": 2 }
+  ]
+}

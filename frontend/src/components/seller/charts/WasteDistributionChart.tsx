@@ -1,13 +1,14 @@
 import { Doughnut } from "react-chartjs-2";
 import type { ChartData, ChartOptions } from "chart.js";
+import analyticsData from "../../../data/sellerAnalytics.json";
 import "./chartConfig";
 
 const wasteDistributionData: ChartData<"doughnut"> = {
-  labels: ["Cotton", "Polyester", "Blended", "Denim", "Other"],
+  labels: analyticsData.wasteDistribution.map((item) => item.category),
   datasets: [
     {
       label: "Waste Quantity",
-      data: [900, 700, 400, 300, 150],
+      data: analyticsData.wasteDistribution.map((item) => item.quantityKg),
       backgroundColor: ["#688b58", "#8fa77d", "#b5c6a6", "#d5dfcc", "#162521"],
       borderWidth: 2,
       borderColor: "#ffffff",
