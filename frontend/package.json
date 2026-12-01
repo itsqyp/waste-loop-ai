@@ -12,7 +12,9 @@
   "dependencies": {
     "@fontsource/varela-round": "^5.3.0",
     "@tailwindcss/vite": "^4.3.5",
+    "chart.js": "^4.6.2",
     "react": "^19.3.1",
+    "react-chartjs-2": "^6.0.0",
     "react-dom": "^19.3.1",
     "react-router-dom": "^7.18.7",
     "remixicon": "^4.9.1",

@@ -1,4 +1,7 @@
 import dashboardData from "../../data/sellerDashboard.json";
+import EarningsChart from "./charts/EarningsChart";
+import WasteDistributionChart from "./charts/WasteDistributionChart";
+import ListingPerformanceChart from "./charts/ListingPerformanceChart";
 
 function SellerOverview() {
   const { statistics, listings, offers } = dashboardData;
@@ -46,6 +49,31 @@ function SellerOverview() {
             <p className="mt-2 text-xs text-jet-black/45">{stat.description}</p>
           </div>
         ))}
+      </section>
+
+      {/* Dashboard Charts */}
+      <section className="mt-8">
+        <div className="mb-5">
+          <h2 className="text-xl font-semibold text-jet-black">
+            Analytics Overview
+          </h2>
+          <p className="mt-1 text-sm text-jet-black/50">
+            Track your earnings, waste inventory, and listing performance.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 gap-6 xl:grid-cols-2">
+          {/* Monthly Earnings */}
+          <div className="xl:col-span-2">
+            <EarningsChart />
+          </div>
+
+          {/* Waste Distribution */}
+          <WasteDistributionChart />
+
+          {/* Listing Performance */}
+          <ListingPerformanceChart />
+        </div>
       </section>
 
       {/* Listings */}
