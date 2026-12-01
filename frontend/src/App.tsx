@@ -3,7 +3,7 @@ import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import LoginPage from "./pages/LoginPage";
 import SellerDashboard from "./pages/SellerDashboard";
 import BuyerDashboard from "./pages/BuyerDashboard";
-
+import TraderDashboard from "./pages/TraderDashboard";
 function App() {
   return (
     <BrowserRouter>
@@ -11,6 +11,7 @@ function App() {
         <Route path="/login" element={<LoginPage />} />
         <Route path="/seller" element={<SellerDashboard />} />
         <Route path="/buyer" element={<BuyerDashboard />} />
+        <Route path="/trader" element={<TraderDashboard />} />
 
         {/* Default route */}
         <Route path="/" element={<Navigate to="/login" replace />} />
