@@ -275,11 +275,12 @@ function IncomingLots() {
 
         {filteredLots.length > 0 ? (
           <div className="overflow-x-auto">
-            <table className="w-full min-w-[1050px] text-left">
+            <table className="w-full min-w-[1150px] text-left">
               <thead>
                 <tr className="bg-porcelain/70 text-[10px] uppercase tracking-wider text-jet-black/45">
                   <th className="px-6 py-4 font-semibold">Lot / Seller</th>
                   <th className="px-4 py-4 font-semibold">Material</th>
+                  <th className="px-4 py-4 font-semibold">Received Date</th>
                   <th className="px-4 py-4 font-semibold">Submitted</th>
                   <th className="px-4 py-4 font-semibold">Measured</th>
                   <th className="px-4 py-4 font-semibold">Verified</th>
@@ -310,6 +311,10 @@ function IncomingLots() {
                       <p className="mt-1 text-[10px] text-jet-black/40">
                         {lot.category}
                       </p>
+                    </td>
+
+                    <td className="px-4 py-4 whitespace-nowrap text-xs text-jet-black/65">
+                      {formatDate(lot.receivedDate)}
                     </td>
 
                     <td className="px-4 py-4 text-xs tabular-nums text-jet-black/65">
@@ -388,12 +393,15 @@ function IncomingLots() {
       </div>
 
       {/* Details Modal */}
-      <IncomingLotDetailsModal
-        lot={selectedLot}
-        onClose={() => setSelectedLotId(null)}
-        onRecordMeasurement={handleRecordMeasurement}
-        onVerifyWeight={handleVerifyWeight}
-      />
+      {selectedLot && (
+        <IncomingLotDetailsModal
+          key={selectedLot.id}
+          lot={selectedLot}
+          onClose={() => setSelectedLotId(null)}
+          onRecordMeasurement={handleRecordMeasurement}
+          onVerifyWeight={handleVerifyWeight}
+        />
+      )}
     </section>
   );
 }
