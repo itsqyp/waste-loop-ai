@@ -1,0 +1,37 @@
+{
+  "categories": [
+    "Cotton",
+    "Polyester",
+    "Blended Fabric",
+    "Denim",
+    "Viscose",
+    "Wool",
+    "Nylon",
+    "Other"
+  ],
+  "fiberTypes": [
+    "Cotton",
+    "Polyester",
+    "Viscose",
+    "Nylon",
+    "Wool",
+    "Elastane",
+    "Acrylic",
+    "Other"
+  ],
+  "units": ["kg", "ton"],
+  "aiDemoResult": {
+    "category": "Cotton",
+    "confidence": 94.6,
+    "composition": [
+      {
+        "fiber": "Cotton",
+        "percentage": 95
+      },
+      {
+        "fiber": "Polyester",
+        "percentage": 5
+      }
+    ]
+  }
+}
