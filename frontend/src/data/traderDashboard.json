@@ -2,7 +2,7 @@
   "trader": {
     "name": "GreenLoop Traders",
     "contact": "Operations Manager",
-    "initials": "GT",
+    "initials": "GL",
     "location": "Gazipur, Bangladesh"
   },
   "statistics": [
@@ -10,165 +10,185 @@
       "id": 1,
       "title": "Incoming Lots",
       "value": "18",
-      "description": "Lots received from sellers",
-      "icon": "ri-inbox-archive-line"
+      "description": "Awaiting inspection and collection",
+      "icon": "ri-inbox-archive-line",
+      "trend": "+4 this week"
     },
     {
       "id": 2,
-      "title": "Available Inventory",
-      "value": "4,850 kg",
-      "description": "Waste currently in stock",
-      "icon": "ri-stack-line"
+      "title": "Processing Batches",
+      "value": "07",
+      "description": "Currently being sorted",
+      "icon": "ri-settings-3-line",
+      "trend": "3 ready for review"
     },
     {
       "id": 3,
-      "title": "Processed Lots",
-      "value": "32",
-      "description": "Lots sorted and consolidated",
-      "icon": "ri-recycle-line"
+      "title": "Available Inventory",
+      "value": "4,850 kg",
+      "description": "Verified and ready to list",
+      "icon": "ri-stack-line",
+      "trend": "+620 kg this month"
     },
     {
       "id": 4,
       "title": "Pending Shipments",
-      "value": "07",
+      "value": "05",
       "description": "Orders awaiting dispatch",
-      "icon": "ri-truck-line"
+      "icon": "ri-truck-line",
+      "trend": "2 dispatches today"
     }
   ],
   "incomingLots": [
     {
       "id": "IN-3001",
-      "seller": "Dhaka Textile Factory",
+      "seller": "Rahim Textile Collection",
       "material": "Cotton Fabric Waste",
       "category": "Cotton",
-      "quantityKg": 180,
+      "sellerSubmittedWeightKg": 850,
+      "traderMeasuredWeightKg": 842,
+      "verifiedWeightKg": null,
       "receivedDate": "2026-12-01",
-      "quality": "Standard",
-      "status": "Received"
+      "location": "Tongi, Gazipur",
+      "status": "Awaiting Verification"
     },
     {
       "id": "IN-3002",
-      "seller": "Modern Knitwear Ltd.",
+      "seller": "M/S Karim Jhut House",
       "material": "Polyester Cutting Waste",
       "category": "Polyester",
-      "quantityKg": 250,
-      "receivedDate": "2026-11-30",
-      "quality": "Premium",
-      "status": "Pending Verification"
+      "sellerSubmittedWeightKg": 620,
+      "traderMeasuredWeightKg": 618,
+      "verifiedWeightKg": 615,
+      "receivedDate": "2026-12-01",
+      "location": "Konabari, Gazipur",
+      "status": "Verified"
     },
     {
       "id": "IN-3003",
-      "seller": "Blue Denim Industries",
+      "seller": "Nahar Garments",
       "material": "Denim Scraps",
       "category": "Denim",
-      "quantityKg": 120,
-      "receivedDate": "2026-11-29",
-      "quality": "Standard",
-      "status": "Received"
+      "sellerSubmittedWeightKg": 430,
+      "traderMeasuredWeightKg": null,
+      "verifiedWeightKg": null,
+      "receivedDate": "2026-11-30",
+      "location": "Sreepur, Gazipur",
+      "status": "Collection Scheduled"
     },
     {
       "id": "IN-3004",
-      "seller": "Eastern Garments",
-      "material": "Mixed Fabric Waste",
-      "category": "Blended Fabric",
-      "quantityKg": 320,
-      "receivedDate": "2026-11-28",
-      "quality": "Industrial",
-      "status": "Processing"
+      "seller": "Mitali Fabric Store",
+      "material": "Mixed Cotton Waste",
+      "category": "Cotton",
+      "sellerSubmittedWeightKg": 1100,
+      "traderMeasuredWeightKg": 1092,
+      "verifiedWeightKg": null,
+      "receivedDate": "2026-11-29",
+      "location": "Board Bazar, Gazipur",
+      "status": "Under Inspection"
     }
   ],
   "processingBatches": [
     {
-      "id": "BT-4001",
-      "name": "Cotton Fiber Batch A",
-      "category": "Cotton",
-      "sourceLots": 4,
-      "inputWeightKg": 820,
-      "outputWeightKg": 790,
-      "quality": "Premium",
-      "status": "Completed",
-      "createdDate": "2026-11-28"
-    },
-    {
-      "id": "BT-4002",
-      "name": "Polyester Batch B",
-      "category": "Polyester",
+      "id": "PB-5001",
+      "batchName": "Cotton Fiber Batch A",
       "sourceLots": 3,
-      "inputWeightKg": 650,
-      "outputWeightKg": 620,
-      "quality": "Standard",
-      "status": "Processing",
-      "createdDate": "2026-11-30"
+      "inputWeightKg": 1250,
+      "processedWeightKg": 1080,
+      "material": "Recycled Cotton Fiber",
+      "stage": "Sorting",
+      "progress": 65,
+      "targetDate": "2026-12-03"
     },
     {
-      "id": "BT-4003",
-      "name": "Denim Batch C",
-      "category": "Denim",
-      "sourceLots": 5,
-      "inputWeightKg": 1100,
-      "outputWeightKg": 1050,
-      "quality": "Premium",
-      "status": "Ready for Verification",
-      "createdDate": "2026-12-01"
+      "id": "PB-5002",
+      "batchName": "Polyester Recovery Batch",
+      "sourceLots": 2,
+      "inputWeightKg": 900,
+      "processedWeightKg": 810,
+      "material": "Polyester Fiber",
+      "stage": "Quality Check",
+      "progress": 90,
+      "targetDate": "2026-12-02"
+    },
+    {
+      "id": "PB-5003",
+      "batchName": "Denim Sorting Batch",
+      "sourceLots": 2,
+      "inputWeightKg": 700,
+      "processedWeightKg": 0,
+      "material": "Sorted Denim Scraps",
+      "stage": "Pending",
+      "progress": 15,
+      "targetDate": "2026-12-05"
     }
   ],
   "shipments": [
     {
-      "id": "SH-5001",
+      "id": "SH-7001",
       "buyer": "EcoFiber Recycling",
       "material": "Recycled Cotton Fiber",
       "quantityKg": 500,
       "destination": "Dhaka",
-      "shipmentDate": "2026-11-29",
-      "status": "Dispatched"
-    },
-    {
-      "id": "SH-5002",
-      "buyer": "Circular Materials BD",
-      "material": "Denim Cutting Waste",
-      "quantityKg": 300,
-      "destination": "Narayanganj",
-      "shipmentDate": "2026-12-01",
+      "dispatchDate": "2026-12-01",
       "status": "Ready for Dispatch"
     },
     {
-      "id": "SH-5003",
+      "id": "SH-7002",
+      "buyer": "Circular Industries",
+      "material": "Polyester Fiber",
+      "quantityKg": 350,
+      "destination": "Narayanganj",
+      "dispatchDate": "2026-12-02",
+      "status": "In Transit"
+    },
+    {
+      "id": "SH-7003",
       "buyer": "EcoFiber Recycling",
-      "material": "Polyester Fabric Waste",
-      "quantityKg": 400,
+      "material": "Denim Cutting Waste",
+      "quantityKg": 200,
       "destination": "Dhaka",
-      "shipmentDate": "2026-12-02",
-      "status": "Pending"
+      "dispatchDate": "2026-12-03",
+      "status": "Preparing"
     }
   ],
   "recentActivity": [
     {
       "id": "ACT-01",
-      "title": "New incoming lot received",
-      "description": "180 kg Cotton Fabric Waste from Dhaka Textile Factory",
+      "title": "Incoming lot received",
+      "description": "Polyester Cutting Waste from M/S Karim Jhut House",
       "date": "2026-12-01",
+      "time": "10:35 AM",
+      "icon": "ri-inbox-archive-line",
       "type": "incoming"
     },
     {
       "id": "ACT-02",
-      "title": "Batch ready for verification",
-      "description": "Denim Batch C — 1,050 kg processed output",
+      "title": "Weight verified",
+      "description": "615 kg accepted for lot IN-3002",
       "date": "2026-12-01",
-      "type": "processing"
+      "time": "09:50 AM",
+      "icon": "ri-scales-3-line",
+      "type": "verification"
     },
     {
       "id": "ACT-03",
-      "title": "Shipment prepared",
-      "description": "300 kg Denim Cutting Waste for Circular Materials BD",
-      "date": "2026-12-01",
-      "type": "shipment"
+      "title": "Processing batch updated",
+      "description": "Polyester Recovery Batch reached quality check",
+      "date": "2026-11-30",
+      "time": "04:20 PM",
+      "icon": "ri-settings-3-line",
+      "type": "processing"
     },
     {
       "id": "ACT-04",
-      "title": "New seller lot received",
-      "description": "250 kg Polyester Cutting Waste from Modern Knitwear Ltd.",
+      "title": "Shipment prepared",
+      "description": "500 kg of Recycled Cotton Fiber for EcoFiber Recycling",
       "date": "2026-11-30",
-      "type": "incoming"
+      "time": "02:15 PM",
+      "icon": "ri-truck-line",
+      "type": "shipment"
     }
   ]
 }
