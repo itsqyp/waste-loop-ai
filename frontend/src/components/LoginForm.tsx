@@ -36,6 +36,8 @@ function LoginForm() {
       navigate("/seller");
     } else if (accountType === "recycler") {
       navigate("/buyer");
+    } else if (accountType === "trader") {
+      navigate("/trader");
     }
   };
   return (
