@@ -1,0 +1,114 @@
+{
+  "seller": {
+    "name": "GreenTex Industries",
+    "contact": "Factory Administrator",
+    "initials": "GT",
+    "location": "Gazipur, Bangladesh"
+  },
+  "statistics": [
+    {
+      "id": 1,
+      "title": "Active Lots",
+      "value": "12",
+      "description": "Currently available listings",
+      "icon": "ri-box-3-line"
+    },
+    {
+      "id": 2,
+      "title": "Total Quantity",
+      "value": "2,450 kg",
+      "description": "Available waste inventory",
+      "icon": "ri-scales-3-line"
+    },
+    {
+      "id": 3,
+      "title": "Offers Received",
+      "value": "08",
+      "description": "From interested buyers",
+      "icon": "ri-hand-coin-line"
+    },
+    {
+      "id": 4,
+      "title": "Total Earnings",
+      "value": "৳85,000",
+      "description": "From completed transactions",
+      "icon": "ri-wallet-3-line"
+    }
+  ],
+  "listings": [
+    {
+      "id": "WL-1001",
+      "material": "Cotton Cutting Waste",
+      "category": "Cotton",
+      "quantity": "450 kg",
+      "price": "৳85/kg",
+      "offers": 4,
+      "status": "Active"
+    },
+    {
+      "id": "WL-1002",
+      "material": "Polyester Fabric Scrap",
+      "category": "Polyester",
+      "quantity": "700 kg",
+      "price": "৳65/kg",
+      "offers": 2,
+      "status": "Active"
+    },
+    {
+      "id": "WL-1003",
+      "material": "Mixed Cotton Fabric",
+      "category": "Blended",
+      "quantity": "300 kg",
+      "price": "৳55/kg",
+      "offers": 1,
+      "status": "Pending"
+    },
+    {
+      "id": "WL-1004",
+      "material": "Denim Waste",
+      "category": "Denim",
+      "quantity": "500 kg",
+      "price": "৳95/kg",
+      "offers": 0,
+      "status": "Sold"
+    },
+    {
+      "id": "WL-1005",
+      "material": "Viscose Cutting Waste",
+      "category": "Viscose",
+      "quantity": "250 kg",
+      "price": "৳75/kg",
+      "offers": 1,
+      "status": "Active"
+    }
+  ],
+  "offers": [
+    {
+      "id": "OF-201",
+      "buyer": "EcoFiber Recycling",
+      "material": "Cotton Cutting Waste",
+      "quantity": "200 kg",
+      "offerPrice": "৳82/kg",
+      "time": "15 minutes ago",
+      "status": "New"
+    },
+    {
+      "id": "OF-202",
+      "buyer": "GreenCycle Industries",
+      "material": "Polyester Fabric Scrap",
+      "quantity": "350 kg",
+      "offerPrice": "৳68/kg",
+      "time": "1 hour ago",
+      "status": "New"
+    },
+    {
+      "id": "OF-203",
+      "buyer": "ReFiber Solutions",
+      "material": "Mixed Cotton Fabric",
+      "quantity": "150 kg",
+      "offerPrice": "৳52/kg",
+      "time": "3 hours ago",
+      "status": "Pending"
+    }
+  ]
+}
