@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useNavigate } from "react-router-dom";
 
 const accountTypes = [
   {
@@ -24,8 +25,17 @@ const accountTypes = [
 ];
 
 function LoginForm() {
+  const [accountType, setAccountType] = useState("");
   const [showPassword, setShowPassword] = useState(false);
+  const navigate = useNavigate();
 
+  const handleLogin = (event: React.FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+
+    if (accountType === "factory") {
+      navigate("/seller");
+    }
+  };
   return (
     <div className="w-full max-w-xl bg-porcelain p-10 text-jet-black shadow-xl">
       {/* Heading */}
@@ -37,7 +47,7 @@ function LoginForm() {
         </p>
       </div>
 
-      <form className="space-y-6">
+      <form onSubmit={handleLogin} className="space-y-6">
         {/* Username */}
         <div>
           <label
@@ -110,7 +120,8 @@ function LoginForm() {
             <select
               id="accountType"
               name="accountType"
-              defaultValue=""
+              value={accountType}
+              onChange={(event) => setAccountType(event.target.value)}
               required
               className="w-full appearance-none border border-jet-black/20 bg-white py-3.5 pl-12 pr-10 text-sm text-jet-black outline-none transition-colors focus:border-dusty-olive"
             >
