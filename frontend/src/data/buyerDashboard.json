@@ -1,0 +1,64 @@
+{
+  "buyer": {
+    "name": "EcoFiber Recycling",
+    "contact": "Procurement Manager",
+    "initials": "ER",
+    "location": "Dhaka, Bangladesh"
+  },
+  "statistics": [
+    {
+      "id": 1,
+      "title": "Available Listings",
+      "value": "128",
+      "description": "Materials ready for purchase",
+      "icon": "ri-store-2-line"
+    },
+    {
+      "id": 2,
+      "title": "Material Categories",
+      "value": "08",
+      "description": "Different waste categories",
+      "icon": "ri-apps-2-line"
+    },
+    {
+      "id": 3,
+      "title": "My Offers",
+      "value": "12",
+      "description": "Offers submitted to traders",
+      "icon": "ri-hand-coin-line"
+    },
+    {
+      "id": 4,
+      "title": "Completed Purchases",
+      "value": "24",
+      "description": "Successfully purchased lots",
+      "icon": "ri-checkbox-circle-line"
+    }
+  ],
+  "recentActivity": [
+    {
+      "id": "BA-1001",
+      "material": "Recycled Cotton Fiber",
+      "trader": "GreenLoop Traders",
+      "quantity": "500 kg",
+      "date": "2026-12-01",
+      "status": "Offer Submitted"
+    },
+    {
+      "id": "BA-1002",
+      "material": "Polyester Fabric Waste",
+      "trader": "EcoWaste Solutions",
+      "quantity": "300 kg",
+      "date": "2026-11-29",
+      "status": "Accepted"
+    },
+    {
+      "id": "BA-1003",
+      "material": "Denim Cutting Waste",
+      "trader": "Circular Materials BD",
+      "quantity": "200 kg",
+      "date": "2026-11-27",
+      "status": "Completed"
+    }
+  ]
+}
