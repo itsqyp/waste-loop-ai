@@ -12,6 +12,34 @@ export type MarketplaceSortOption =
   | "price-high"
   | "quantity-high";
 
+export type MarketplaceViewMode = "grid" | "list";
+
+export interface MarketplaceListing {
+  id: string;
+  name: string;
+  category: string;
+  image: string;
+  description: string;
+  composition: {
+    fiber: string;
+    percentage: number;
+  }[];
+  availableQuantityKg: number;
+  minimumOrderKg: number;
+  pricePerKg: number;
+  quality: string;
+  processingMethod: string;
+  color: string;
+  location: string;
+  trader: {
+    name: string;
+    rating: number;
+  };
+  publishedDate: string;
+  status: string;
+  featured: boolean;
+}
+
 export interface MarketplaceSearchProps {
   searchTerm: string;
   onSearchChange: (value: string) => void;
@@ -30,4 +58,17 @@ export interface MarketplaceToolbarProps {
   resultCount: number;
   sortBy: MarketplaceSortOption;
   onSortChange: (value: MarketplaceSortOption) => void;
+  viewMode: MarketplaceViewMode;
+  onViewModeChange: (value: MarketplaceViewMode) => void;
+}
+
+export interface WasteListingCardProps {
+  listing: MarketplaceListing;
+  viewMode: MarketplaceViewMode;
+  onViewDetails: (listing: MarketplaceListing) => void;
+}
+
+export interface ListingDetailsModalProps {
+  listing: MarketplaceListing | null;
+  onClose: () => void;
 }
