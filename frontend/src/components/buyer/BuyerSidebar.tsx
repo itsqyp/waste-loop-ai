@@ -11,6 +11,8 @@ interface BuyerSidebarProps {
   onClose: () => void;
   activeSection: BuyerSection;
   onNavigate: (section: BuyerSection) => void;
+  buyerName: string;
+  buyerInitials: string;
 }
 
 const navigationItems: {
@@ -50,6 +52,8 @@ function BuyerSidebar({
   onClose,
   activeSection,
   onNavigate,
+  buyerName,
+  buyerInitials,
 }: BuyerSidebarProps) {
   const handleNavigation = (section: BuyerSection) => {
     onNavigate(section);
@@ -87,12 +91,12 @@ function BuyerSidebar({
         {/* Buyer Account */}
         <div className="mx-5 mt-6 flex items-center gap-3 rounded-xl bg-white/5 p-4">
           <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-dusty-olive font-bold text-white">
-            ER
+            {buyerInitials}
           </div>
 
           <div className="min-w-0">
             <p className="truncate text-sm font-semibold text-white">
-              EcoFiber Recycling
+              {buyerName}
             </p>
             <p className="mt-1 text-xs text-porcelain/50">Recycler / Buyer</p>
           </div>
