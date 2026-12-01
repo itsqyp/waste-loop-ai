@@ -7,7 +7,7 @@ import BuyerHeader from "../components/buyer/BuyerHeader";
 import BuyerOverview from "../components/buyer/BuyerOverview";
 
 import buyerData from "../data/buyerDashboard.json";
-
+import Marketplace from "../components/buyer/marketplace/Marketplace";
 const sectionTitles: Record<BuyerSection, string> = {
   dashboard: "Dashboard",
   marketplace: "Marketplace",
@@ -32,6 +32,7 @@ function BuyerDashboard() {
         );
 
       case "marketplace":
+        return <Marketplace />;
       case "offers":
       case "purchases":
       case "saved":
