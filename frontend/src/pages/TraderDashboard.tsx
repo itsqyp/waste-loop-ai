@@ -7,7 +7,7 @@ import TraderHeader from "../components/trader/TraderHeader";
 import TraderOverview from "../components/trader/TraderOverview";
 
 import traderData from "../data/traderDashboard.json";
-
+import IncomingLots from "../components/trader/incoming/IncomingLots";
 const sectionTitles: Record<TraderSection, string> = {
   dashboard: "Dashboard",
   incoming: "Incoming Lots",
@@ -30,6 +30,7 @@ function TraderDashboard() {
         return <TraderOverview />;
 
       case "incoming":
+        return <IncomingLots />;
       case "processing":
       case "inventory":
       case "shipments":
