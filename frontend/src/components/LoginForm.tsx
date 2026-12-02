@@ -40,6 +40,8 @@ function LoginForm() {
       navigate("/trader");
     } else if (accountType === "transport") {
       navigate("/transport");
+    } else if (accountType === "admin") {
+      navigate("/admin");
     }
   };
   return (
