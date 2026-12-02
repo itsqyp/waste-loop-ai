@@ -5,6 +5,8 @@ import SellerDashboard from "./pages/SellerDashboard";
 import BuyerDashboard from "./pages/BuyerDashboard";
 import TraderDashboard from "./pages/TraderDashboard";
 import TransportDashboard from "./pages/TransportDashboard";
+import AdminDashboard from "./pages/AdminDashboard";
+
 function App() {
   return (
     <BrowserRouter>
@@ -14,6 +16,7 @@ function App() {
         <Route path="/buyer" element={<BuyerDashboard />} />
         <Route path="/trader" element={<TraderDashboard />} />
         <Route path="/transport" element={<TransportDashboard />} />
+        <Route path="/admin" element={<AdminDashboard />} />
         {/* Default route */}
         <Route path="/" element={<Navigate to="/login" replace />} />
 
