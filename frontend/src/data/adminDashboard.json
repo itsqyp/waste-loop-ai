@@ -1,0 +1,90 @@
+{
+  "admin": {
+    "name": "Admin User",
+    "initials": "AU",
+    "role": "Platform Administrator"
+  },
+  "statistics": [
+    {
+      "id": "recycled",
+      "title": "Total Reused & Recycled",
+      "value": "128.5 MT",
+      "description": "Material recovered through the platform",
+      "icon": "ri-recycle-line",
+      "trend": "+12.8%",
+      "trendType": "positive"
+    },
+    {
+      "id": "savings",
+      "title": "Estimated CO₂ Savings",
+      "value": "86.2 MT",
+      "description": "Estimated emissions avoided",
+      "icon": "ri-leaf-line",
+      "trend": "+8.4%",
+      "trendType": "positive"
+    },
+    {
+      "id": "transactions",
+      "title": "Total Transactions",
+      "value": "1,284",
+      "description": "Completed platform transactions",
+      "icon": "ri-exchange-funds-line",
+      "trend": "+16.2%",
+      "trendType": "positive"
+    },
+    {
+      "id": "pending",
+      "title": "Pending Reviews",
+      "value": "24",
+      "description": "Listings and organizations awaiting review",
+      "icon": "ri-time-line",
+      "trend": "Needs attention",
+      "trendType": "neutral"
+    }
+  ],
+  "impactData": [
+    { "month": "Jan", "recycledKg": 6200, "co2SavedKg": 4100 },
+    { "month": "Feb", "recycledKg": 7800, "co2SavedKg": 5200 },
+    { "month": "Mar", "recycledKg": 8500, "co2SavedKg": 5700 },
+    { "month": "Apr", "recycledKg": 9200, "co2SavedKg": 6100 },
+    { "month": "May", "recycledKg": 10800, "co2SavedKg": 7200 },
+    { "month": "Jun", "recycledKg": 12400, "co2SavedKg": 8300 }
+  ],
+  "transactionSummary": {
+    "totalValue": 4825000,
+    "completed": 1284,
+    "pending": 42,
+    "cancelled": 18,
+    "disputed": 7
+  },
+  "recentActivity": [
+    {
+      "id": "ACT-001",
+      "title": "New organization verified",
+      "description": "Green Future Recycling was approved",
+      "date": "2026-12-02",
+      "time": "10:45 AM",
+      "icon": "ri-building-line"
+    },
+    {
+      "id": "ACT-002",
+      "title": "Listing approved",
+      "description": "Recycled PET flakes listing was approved",
+      "date": "2026-12-02",
+      "time": "09:30 AM",
+      "icon": "ri-checkbox-circle-line"
+    },
+    {
+      "id": "ACT-003",
+      "title": "Shipment dispute reported",
+      "description": "A quantity mismatch was reported for SHP-1042",
+      "date": "2026-12-01",
+      "time": "04:20 PM",
+      "icon": "ri-alert-line"
+    }
+  ],
+  "pendingListings": [],
+  "pendingOrganizations": [],
+  "disputedShipments": [],
+  "transactions": []
+}
