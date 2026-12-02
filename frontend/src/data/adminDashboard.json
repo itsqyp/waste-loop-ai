@@ -83,8 +83,117 @@
       "icon": "ri-alert-line"
     }
   ],
-  "pendingListings": [],
-  "pendingOrganizations": [],
+  "pendingListings": [
+    {
+      "id": "LST-2041",
+      "title": "Recycled PET Flakes",
+      "trader": "GreenCycle Traders",
+      "category": "Plastic",
+      "quantityKg": 2500,
+      "pricePerKg": 82,
+      "quality": "Grade A",
+      "location": "Gazipur, Bangladesh",
+      "description": "Clean, sorted and processed PET flakes suitable for recycled fiber and packaging production.",
+      "processingMethod": "Washed, dried and machine-sorted",
+      "composition": [
+        { "material": "PET", "percentage": 95 },
+        { "material": "Other plastics", "percentage": 5 }
+      ],
+      "submittedDate": "2026-12-01",
+      "status": "Pending"
+    },
+    {
+      "id": "LST-2042",
+      "title": "Sorted Cotton Textile Waste",
+      "trader": "EcoFiber Solutions",
+      "category": "Textile",
+      "quantityKg": 1800,
+      "pricePerKg": 65,
+      "quality": "Grade B",
+      "location": "Narayanganj, Bangladesh",
+      "description": "Sorted cotton-rich textile scraps collected from garment production facilities.",
+      "processingMethod": "Color sorting and manual grading",
+      "composition": [
+        { "material": "Cotton", "percentage": 80 },
+        { "material": "Polyester", "percentage": 20 }
+      ],
+      "submittedDate": "2026-12-01",
+      "status": "Pending"
+    },
+    {
+      "id": "LST-2043",
+      "title": "Recycled Corrugated Cardboard",
+      "trader": "PaperLoop Traders",
+      "category": "Paper",
+      "quantityKg": 4200,
+      "pricePerKg": 28,
+      "quality": "Grade A",
+      "location": "Dhaka, Bangladesh",
+      "description": "Baled corrugated cardboard sorted and prepared for paper recycling.",
+      "processingMethod": "Sorted, compressed and baled",
+      "composition": [
+        { "material": "Corrugated cardboard", "percentage": 100 }
+      ],
+      "submittedDate": "2026-11-30",
+      "status": "Pending"
+    }
+  ],
+  "pendingOrganizations": [
+    {
+      "id": "ORG-301",
+      "name": "Green Future Recycling",
+      "organizationType": "Recycler",
+      "registrationNumber": "RJSC-2024-10231",
+      "contactPerson": "Rahim Ahmed",
+      "email": "contact@greenfuture.example",
+      "phone": "+880 1712-345678",
+      "address": "Tongi, Gazipur, Bangladesh",
+      "submittedDate": "2026-12-01",
+      "documents": [
+        "Trade License",
+        "Company Registration",
+        "Tax Identification Certificate"
+      ],
+      "description": "A recycling company specializing in plastic recovery and processing.",
+      "status": "Pending"
+    },
+    {
+      "id": "ORG-302",
+      "name": "Eco Textile Industries",
+      "organizationType": "Factory",
+      "registrationNumber": "RJSC-2023-20518",
+      "contactPerson": "Nusrat Jahan",
+      "email": "admin@ecotextile.example",
+      "phone": "+880 1812-456789",
+      "address": "Narayanganj, Bangladesh",
+      "submittedDate": "2026-11-30",
+      "documents": [
+        "Trade License",
+        "Factory Registration",
+        "Environmental Clearance"
+      ],
+      "description": "A textile manufacturing facility looking to sell reusable production waste.",
+      "status": "Pending"
+    },
+    {
+      "id": "ORG-303",
+      "name": "RapidMove Logistics",
+      "organizationType": "Transport Partner",
+      "registrationNumber": "TR-2025-30941",
+      "contactPerson": "Sajid Karim",
+      "email": "operations@rapidmove.example",
+      "phone": "+880 1912-567890",
+      "address": "Tejgaon, Dhaka, Bangladesh",
+      "submittedDate": "2026-11-29",
+      "documents": [
+        "Trade License",
+        "Vehicle Registration",
+        "Transport Permit"
+      ],
+      "description": "A logistics provider offering goods transportation and shipment services.",
+      "status": "Pending"
+    }
+  ],
   "disputedShipments": [],
   "transactions": []
 }
