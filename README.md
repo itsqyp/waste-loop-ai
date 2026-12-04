@@ -1,5 +1,7 @@
 # WasteLoopAI – Frontend
 
+Link = https://waste-loop-ai.netlify.app
+
 A frontend demo of **WasteLoopAI**, a digital waste management and recycling platform designed to connect factories, waste traders, recyclers, and transport partners.
 
 ## Features
